@@ -49,7 +49,7 @@ LIMIT 5;
 Data cleaning · Aggregations · `GROUP BY` · `HAVING` · `CASE` · Filtering and sorting
 
 ## 📂 Files
-- `zepto.sql`: table creation, cleaning and analysis queries
+- `zepto_v2.csv`: raw dataset (prices in paise)
 
 ## 🙏 Credits
 Project idea and walkthrough from Amlan Mohanty's YouTube tutorial. I built and ran it myself in PostgreSQL.
